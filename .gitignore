@@ -1,0 +1,12 @@
+# User private modules (never overwritten on upstream upgrades)
+custom/*
+!custom/README.md
+
+# Local upgrade snapshots
+.backup/
+
+# Python & OS noise
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

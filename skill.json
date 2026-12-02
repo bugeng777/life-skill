@@ -1,0 +1,11 @@
+{
+  "name": "life",
+  "version": "0.2.0",
+  "repo": "bugeng777/life-skill",
+  "branch": "main",
+  "modules": [
+    "domain-brief-builder",
+    "anime-watch-order",
+    "anime-subtitles"
+  ]
+}
