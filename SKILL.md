@@ -1,24 +1,7 @@
 ---
 name: life
 description: >-
-  Personal daily-life assistant and extensible, self-updatable life-skills hub
-  (日常生活技能合集). Use this skill whenever the user invokes /life, asks what
-  daily-life tasks the skill can help with, wants to check for updates or
-  upgrade this skill (检查更新/升级life skill), wants to add a new daily-life
-  capability into this skill, or requests help with any registered capability —
-  currently including: structured fill-in-the-blank brief & prompt scaffolding
-  for unfamiliar domains such as game visuals, design, or new hobbies
-  (陌生领域拆解、不知道怎么描述想要什么、填空式表达模板、游戏画面/概念图描述框架、
-  让AI生成更贴合心里想法), anime watch-order explanation & spoiler-safe viewing
-  guide (番剧/动漫观看顺序解析、播放顺序指南、多季/OAD/OVA/剧场版目录盘点与防剧透顺序),
-  anime/video subtitle search & download (番剧/动漫/影视字幕下载), checking
-  missing or mismatched subtitles (检查缺字幕/字幕未关联), fixing VLC/mobile
-  subtitle mismatches, wrong-episode loading, desync, garbled text, or missing
-  fonts (解决VLC加载字幕对不上/串集/不同步/乱码/缺字体), syncing BD/DVD
-  subtitle timing (校准字幕时间轴/TV与BD分段调轴), generating clean
-  mobile-compatible SRT from ASS (ASS转纯净SRT), lossless MKV subtitle & font
-  muxing (MKV无损内封字幕与字体 方便手机/VLC播放), and adding viewing-order
-  filename/folder prefixes (整理番剧/OAD观看顺序编号).
+  Daily-life skill hub. Use for /life, capability lookup, updates, or adding modules. Turn vague game art, design, or hobby ideas into a fill-in brief and prompt. Plan spoiler-free anime watch order, including OVA/OAD and movies, audit seasons, and number files. Find, download, match, sync, or convert subtitles for VLC or phones, including BD/DVD timing, garbled text, missing fonts, ASS to SRT, and lossless MKV subtitle/font muxing. 日常生活技能合集：查功能、更新或添加模块；游戏美术、设计和新爱好需求填空；番剧防剧透顺序、缺季盘点和文件编号；字幕搜索下载、串集、调轴、乱码缺字、ASS 转 SRT、MKV 无损内封字幕和字体。
 ---
 
 # Life — 可持续扩展、可自动更新的日常生活技能库
