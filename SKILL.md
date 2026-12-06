@@ -1,7 +1,7 @@
 ---
 name: life
 description: >-
-  Daily-life skill hub. Use for /life, capability lookup, updates, or adding modules. Turn vague game art, design, or hobby ideas into a fill-in brief and prompt. Plan spoiler-free anime watch order, including OVA/OAD and movies, audit seasons, and number files. Find, download, match, sync, or convert subtitles for VLC or phones, including BD/DVD timing, garbled text, missing fonts, ASS to SRT, and lossless MKV subtitle/font muxing. 日常生活技能合集：查功能、更新或添加模块；游戏美术、设计和新爱好需求填空；番剧防剧透顺序、缺季盘点和文件编号；字幕搜索下载、串集、调轴、乱码缺字、ASS 转 SRT、MKV 无损内封字幕和字体。
+  Daily-life skill hub. Use for /life, capability lookup, updates, or adding modules. Turn vague game art, design, or hobby ideas into a fill-in brief and prompt. Clean and shorten long downloaded video folder and file names into a chosen language while keeping subtitles paired. Plan spoiler-free anime watch order, including OVA/OAD and movies, audit seasons, and number files. Find, download, match, sync, or convert subtitles for VLC or phones, including BD/DVD timing, garbled text, missing fonts, ASS to SRT, and lossless MKV subtitle/font muxing. 日常生活技能合集：查功能、更新或添加模块；游戏美术、设计和新爱好需求填空；清理缩短下载视频文件夹和文件名（按中文/英文/日文等自定义语言重命名并同步字幕）；番剧防剧透顺序、缺季盘点和文件编号；字幕搜索下载、串集、调轴、乱码缺字、ASS 转 SRT、MKV 无损内封字幕和字体。
 ---
 
 # Life — 可持续扩展、可自动更新的日常生活技能库
@@ -39,6 +39,7 @@ description: >-
 | 能力 ID | 能力名称 | 触发场景 / 典型需求 | 详细手册 | 配套脚本 |
 | :--- | :--- | :--- | :--- | :--- |
 | `domain-brief-builder` | **陌生领域拆解与填空式需求表达** | 进入不熟悉的领域（如想做游戏先生成画面、做设计、选设备、规划新事物）心里有感觉但**不知道怎么描述**；由 AI 拆出白话维度+对标选项填空模板，填入后再升维翻译成高精度 Prompt / 规范并按槽位微调 | [domain-brief-builder.md](./modules/domain-brief-builder.md) | — |
+| `media-clean-rename` | **下载视频文件夹与文件名极简重命名（自定义语言）** | 下载好的视频/番剧/电影文件夹与文件名太长、夹杂压制组/编码/分辨率/CRC 等无用信息，**主动提醒并按用户指定的语言（中文/英文/日文/双语等）批量改成简短易读的名称**，同步保持外挂字幕/封面配对并支持一键撤销 | [media-clean-rename.md](./modules/media-clean-rename.md) | [media_rename.py](./scripts/media_rename.py) |
 | `anime-watch-order` | **番剧目录盘点与规范观看顺序指南** | 下载了番剧/多季/OAD/OVA/剧场版目录不知道播放顺序、分不清某文件夹是第几部、看不懂 `3.25`/`0.5A`/`13.5` 等特殊编号、想知道防剧透观看路线、按顺序给文件或分季文件夹加 `[01]` 前缀 | [anime-watch-order.md](./modules/anime-watch-order.md) | [subtitle_kit.py](./scripts/subtitle_kit.py) |
 | `anime-subtitles` | **番剧/影视字幕下载、匹配、VLC 排错与整理** | 查缺字幕（外挂+内封）、开源仓库搜/下番剧字幕、**VLC/手机播放器加载字幕对不上/串集/不同步/乱码/缺字体排查与根治**、外挂字幕自动配对改名、BD/DVD 恒定与分段调轴、ASS 转纯净手机兼容 SRT、无损内封字幕与字体附件进 MKV | [anime-subtitles.md](./modules/anime-subtitles.md) | [subtitle_kit.py](./scripts/subtitle_kit.py)<br>[sub_share_search.py](./scripts/sub_share_search.py) |
 | `skill-update` | **技能版本检查、自动升级与回滚** | 查看当前版本、检查上游是否有新模块或修复、一键无损升级（保留 `custom/` 私有模块）、更新后回滚 | 见下方「检查与更新技能」 | [update_skill.py](./scripts/update_skill.py) |

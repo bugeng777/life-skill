@@ -2,6 +2,13 @@
 
 All notable changes to the `life` Agent Skill will be documented in this file.
 
+## [0.3.0] - 2026-12-07
+
+### Added
+- **`media-clean-rename` Module (`modules/media-clean-rename.md`)**: Proactively detects long/noisy downloaded video folders & filenames (release group tags, codec/resolution/CRC clutter) and offers to shorten and standardize them into a user-chosen language (Simplified/Traditional Chinese, English, Japanese, bilingual, etc.).
+- **Zero-Dependency Rename Toolkit (`scripts/media_rename.py`)**: Supports `scan` (noise detection + paired sidecar discovery), `apply --dry-run` (safe collision/illegal-char checks, automatic subtitle/NFO/artwork sidecar pairing, deepest-first directory renaming, case-only/swap staging), and `undo` (lossless rollback via auto-generated undo manifest).
+- **Cross-Module Proactive Hints**: Linked `anime-watch-order` and `anime-subtitles` proactive suggestion lists to `media-clean-rename` when long or cluttered media filenames are detected.
+
 ## [0.2.0] - 2026-12-03
 
 ### Added
