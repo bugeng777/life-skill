@@ -2,6 +2,12 @@
 
 All notable changes to the `life` Agent Skill will be documented in this file.
 
+## [0.3.0] - 2026-12-06
+
+### Added
+- **PDF ↔ Word**: Local Word-to-PDF export and editable PDF-to-DOCX conversion, with separate OCR handling and layout checks.
+- **Image compression**: Lossless PNG compression by default, preserving original dimensions and metadata. Keep the original when an image cannot be made smaller without a verified lossless path.
+
 ## [0.2.0] - 2026-12-03
 
 ### Added
